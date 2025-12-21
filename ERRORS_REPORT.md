@@ -17,6 +17,7 @@
 Доказательства:
 - Error1_1.png - Error1_3.png
 - Solution1_1.png - Solution1_3.png
+- Screenshot_4.png Screenshot_5.png 
 
 ### Ошибка 2 - неверная работа с сидом
 Место: step.py и run_simulation.py
@@ -34,8 +35,7 @@
 Проверка:
 Поведение симуляции соответствует ожидаемому.
 Доказательства:
-- screenshot_if_condition.png
-- screenshot_locals.png
+- Screenshot_6.png  Screenshot_7.png 
 
 ### Ошибка 3 - неправильная обработка пустой библиотеки
 Место: step.py
@@ -53,8 +53,7 @@
 Проверка:
 Поведение симуляции при удалении из библиотеки несуществующей книги адекватно и не меняется
 Доказательства:
-- screenshot_if_condition.png
-- screenshot_locals.png
+- Screenshot_8.png Screenshot_9.png 
 
 ### Ошибка 4 - невозможно вывести содержимое книги
 Место: book.py
@@ -72,8 +71,7 @@
 Проверка:
 Вывести объект класса Book через print
 Доказательства:
-- screenshot_if_condition.png
-- screenshot_locals.png
+- Screenshot_10.png Screenshot_11.png 
 
 ### Ошибка 5 - постоянное стандартное значение рандомной переменной
 Место: step.py
@@ -91,5 +89,4 @@
 Проверка:
 Запустить step несколько раз в симуляции. В среднем каждый раз разное значение
 Доказательства:
-- screenshot_if_condition.png
-- screenshot_locals.png
+Аналогично ошибке 3
