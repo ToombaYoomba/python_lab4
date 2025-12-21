@@ -1,6 +1,7 @@
 from src.book import Book
 
-class BookCollection():
+
+class BookCollection:
     def __init__(self, books: list[Book] = []):
         self.books = books
 
@@ -11,10 +12,10 @@ class BookCollection():
             return self.books[key]
         else:
             raise TypeError(f"Invalid key type: {type(key)}")
-    
+
     def __len__(self):
         return len(self.books)
-    
+
     def add_to_coll(self, book):
         self.books.append(book)
 
@@ -22,4 +23,4 @@ class BookCollection():
         if book in self.books:
             self.books.remove(book)
         else:
-            raise ValueError("Книга не найдена в коллекции")
+            raise ValueError(f"Книга {str(book)} не найдена в коллекции")

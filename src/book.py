@@ -6,4 +6,7 @@ class Book():
         self.genre = genre
         self.isbn = isbn
 
+    def __str__(self):
+        return f"Book('{self.title}', '{self.author}', {self.year}, '{self.genre}', '{self.isbn}')"
+
 

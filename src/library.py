@@ -11,12 +11,12 @@ class Library():
         suitable: list[Book] = self.bookcollection.books
 
         if isbn is not None:
-            suitable = [self.indexdict.dict_isbn[isbn]]
-            return suitable
+            suitable_isbn = [book for book in self.indexdict.dict_isbn[isbn]]
+            suitable = set(suitable).intersection(suitable_isbn)
 
         if title is not None:
-            suitable = [self.indexdict.dict_title[title]]
-            return suitable
+            suitable_title = [book for book in self.indexdict.dict_title[title]]
+            suitable = set(suitable).intersection(suitable_title)
 
         if author is not None:
             suitable_author = [book for book in self.indexdict.dict_author[author]]
@@ -39,5 +39,18 @@ class Library():
     def rem(self, book: Book):
         self.bookcollection.rem_from_coll(book)
         self.indexdict.remove_from_dict(book)
+
+    def __repr__(self):
+        books_to_print = []
+        for book in self.bookcollection:
+            books_to_print.append(str(book))
+
+        if not books_to_print:
+            return "Library(empty)"
         
-        
+        books_str = ",\n    ".join(books_to_print)
+
+        return f"Library([\n    {books_str}\n])"
+    
+    def __len__(self):
+        return len(self.bookcollection)
