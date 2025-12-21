@@ -52,10 +52,10 @@
  - Также поэтому в тестах на удаление нужно добавить книгу, чтобы потом её удалить
 
 ## Инструкция к использованию
-```запустить симуляцию```
+```запустить симуляцию``` \
 ```ввести число шагов и сид```
 ### Установить репозиторий
-```pip install -e git+https://github.com/ToombaYoomba/python_lab4``` 
+```pip install -e git+https://github.com/ToombaYoomba/python_lab4``` \
 ```cd python_lab4```
 ### Запустить
 ```py -m src.main```
