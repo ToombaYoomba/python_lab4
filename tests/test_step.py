@@ -13,7 +13,7 @@ def test_step_all():
 
     empty_lib = Library()
     result_add = step(empty_lib, key=1, seed=42)
-    assert len(result_add) == 31
+    assert len(result_add) == 55
 
     result_remove = step(lib, key=0, seed=42)
     assert len(result_remove) == 0

@@ -13,7 +13,6 @@ from src.book import Book
     ]
 )
 def test_book(title, author, year, genre, isbn, expected_str, expectation):
-    """Тестирование класса Book: создание и строковое представление"""
     with expectation:
         book = Book(title, author, year, genre, isbn)
         assert str(book) == expected_str

@@ -3,11 +3,20 @@ from src.bookcollection import BookCollection
 from src.indexdict import IndexDict
 
 class Library():
+    """
+    Класс библиотеки
+
+    Имеет в себе коллекцию книг и словарную ĸоллеĸцию
+    Имеет метод поиска книги по её параметрам, который использует словарную коллекцию
+    При добавлении или удалении книги меняется и коллекция книг и словарная коллекция
+    Имеет магический метод __repr__ для вывода содержимого библиотеки
+    Имеет магический метод __len__ для вывода числа книг
+    """
     def __init__(self, books: list[Book] = []):
         self.bookcollection: BookCollection = BookCollection(books)
         self.indexdict: IndexDict = IndexDict(books)
 
-    def search(self, title: str = None, author: str = None, year: int = None, genre: str = None, isbn: str = None):
+    def search(self, title: str | None = None, author: str | None = None, year: int | None = None, genre: str | None = None, isbn: str | None = None):
         suitable: list[Book] = self.bookcollection.books
 
         if isbn is not None:

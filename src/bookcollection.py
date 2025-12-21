@@ -2,6 +2,15 @@ from src.book import Book
 
 
 class BookCollection:
+    """
+    Класс коллекции книг
+
+    Имеет в себе список классовых объектов книг
+    Имеет магический метод __getitem__ для доступа по индеĸсу / ĸлючу
+    Имеет магический метод __len__ для вывода числа книг
+    Имеет магический метод __iter__ для итерируемости класса
+    Иммет функции для добавления и удаления книги из коллекции
+    """
     def __init__(self, books: list[Book] = []):
         self.books = books
 
@@ -12,6 +21,9 @@ class BookCollection:
             return self.books[key]
         else:
             raise TypeError(f"Invalid key type: {type(key)}")
+        
+    def __iter__(self):
+        return iter(self.books)
 
     def __len__(self):
         return len(self.books)

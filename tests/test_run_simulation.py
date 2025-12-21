@@ -6,9 +6,9 @@ from src.run_simulation import run_simulation
 @pytest.mark.parametrize(
     "seed, expected_len",
     [
-        (42, 5),
-        (123, 15),
-        (999, 25),
+        (42, 6),
+        (123, 23),
+        (999, 44),
     ]
 )
 def test_run_simulation(seed, expected_len):

@@ -2,7 +2,13 @@ from src.book import Book
 
 
 class IndexDict:
-    def __init__(self, books=[]):
+    """
+    Класс словарной ĸоллеĸции
+
+    Имеет в себе словари классовых объектов книги, сортирующие книги по их параметрам
+    При добавлении или удалении книги меняется каждый из словарей
+    """
+    def __init__(self, books: list[Book] = []):
         self.dict_isbn: dict[str, list[Book]] = {}
         isbns = tuple([book.isbn for book in books])
         for isbn in isbns:
